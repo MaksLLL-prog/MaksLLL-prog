@@ -58,7 +58,7 @@ My goal is to create software that is powerful, independent and thoughtfully des
 <tr>
 <td colspan="2" align="center">
 
-<a href="https://github.com/MaksLLL-prog/Selena.AI">
+<a href="https://github.com/MaksLLL-prog/Caustic-DE">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=MaksLLL-prog&repo=Selena.AI&theme=github_dark&hide_border=true" width="50%" alt="Selena.AI" />
 </a>
 
